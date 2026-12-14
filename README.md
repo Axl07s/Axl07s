@@ -9,8 +9,7 @@
 </p>
 
 <p align="center">
-IT Engineering undergraduate student in Ecuador & full-stack developer.
-Hi, I'm Axel. I am a full-stack software engineer specializing in building high-performance web applications, modern SaaS dashboards, and production-ready AI pipelines. Proficient in React 19, Next.js 15, TypeScript, Tailwind CSS, Node.js, and Python (FastAPI). I focus on clean software architecture, zero-hydration latency, and delivering maintainable, production-grade code.
+Hi, I'm Axel. I am a IT Engineering undergraduate student in Ecuador & full-stack developer specializing in building high-performance web applications, modern SaaS dashboards, and production-ready AI pipelines. Proficient in React 19, Next.js 15, TypeScript, Tailwind CSS, Node.js, and Python (FastAPI). I focus on clean software architecture, zero-hydration latency, and delivering maintainable, production-grade code.
 </p>
 
 <p align="center">
